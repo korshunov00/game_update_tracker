@@ -1,0 +1,24 @@
+{
+  "name": "game-update-tracker",
+  "version": "1.0.0",
+  "description": "A service to track updates for CS2 and Dota 2 and send notifications via Telegram.",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "node-telegram-bot-api": "^0.60.0",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.4",
+    "ts-node": "^10.4.0",
+    "eslint": "^7.32.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "license": "MIT"
+}
